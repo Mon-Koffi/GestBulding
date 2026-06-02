@@ -1,0 +1,13 @@
+# Supabase (existant)
+VITE_SUPABASE_URL=https://votre-projet.supabase.co
+VITE_SUPABASE_ANON_KEY=votre-cle-anon
+
+# Stripe (NOUVEAU)
+VITE_STRIPE_PUBLIC_KEY=pk_live_xxx
+STRIPE_SECRET_KEY=sk_live_xxx
+STRIPE_WEBHOOK_SECRET=whsec_xxx
+VITE_STRIPE_PRICE_MONTHLY=price_monthly_xxx
+VITE_STRIPE_PRICE_YEARLY=price_yearly_xxx
+
+# Supabase Storage (NOUVEAU)
+VITE_SUPABASE_BUCKET=documents

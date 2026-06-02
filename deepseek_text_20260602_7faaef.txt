@@ -1,0 +1,14 @@
+buildflow-btp/
+├── 📄 index.html           # Page d'accueil
+├── 📄 login.html           # Connexion / Inscription
+├── 📄 dashboard.html       # Application principale
+├── 📄 app.js               # Logique métier
+├── 📄 style.css            # Styles complets
+├── 📄 sw.js                # Service Worker (hors ligne)
+├── 📄 vercel.json          # Configuration Vercel
+├── 📄 package.json         # Dépendances
+├── 📄 .gitignore           # Fichiers ignorés
+├── 📄 .env.example         # Variables d'environnement
+├── 📄 README.md            # Documentation complète
+└── 📁 supabase/
+    └── 📄 schema.sql       # Structure de la base de données

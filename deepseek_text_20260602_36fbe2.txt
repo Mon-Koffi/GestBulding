@@ -1,0 +1,24 @@
+buildflow-btp/
+├── 📄 index.html
+├── 📄 login.html
+├── 📄 dashboard.html
+├── 📄 dashboard-personnalise.html  # NOUVEAU
+├── 📄 planning.html                 # NOUVEAU
+├── 📄 payment.html                  # NOUVEAU
+├── 📄 invoices.html                 # NOUVEAU
+├── 📄 documents.html                # NOUVEAU
+├── 📄 devis-generator.html          # NOUVEAU
+├── 📄 app.js
+├── 📄 style.css
+├── 📄 sw.js
+├── 📄 stripe-config.js              # NOUVEAU
+├── 📄 calendar-config.js            # NOUVEAU
+├── 📄 upload-config.js              # NOUVEAU
+├── 📄 widgets-config.js             # NOUVEAU
+├── 📄 preferences.js                # NOUVEAU
+├── 📄 vercel.json
+├── 📄 package.json
+├── 📄 .env.example                  # MIS À JOUR
+├── 📄 README.md                     # MIS À JOUR
+└── 📁 supabase/
+    └── 📄 schema.sql                # MIS À JOUR
